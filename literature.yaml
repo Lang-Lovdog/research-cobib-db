@@ -2671,3 +2671,25 @@ Rodosthenous2021:
   title: Multi-view Data Visualisation via Manifold Learning
   year: 2021
 ...
+---
+Raheja_2018:
+  ENTRYTYPE: article
+  author:
+  - first: Jagdish Lal
+    last: Raheja
+  - first: Mona
+    last: Chandra
+  - first: Ankit
+    last: Chaudhary
+  doi: 10.1016/j.patrec.2017.09.034
+  issn: 0167-8655
+  journal: Pattern Recognition Letters
+  month: nov
+  pages: 14{\textendash}19
+  publisher: Elsevier BV
+  title: 3D gesture based real-time object selection and recognition
+  url:
+  - http://dx.doi.org/10.1016/j.patrec.2017.09.034
+  volume: 115
+  year: 2018
+...
