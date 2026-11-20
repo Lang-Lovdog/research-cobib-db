@@ -2598,3 +2598,14 @@ becker2006string:
   - https://books.google.com.mx/books?id=WgUkSTJWQacC
   year: 2006
 ...
+---
+skychutt_ml_course:
+  ENTRYTYPE: misc
+  author:
+  - '{Skychutt}'
+  howpublished: 
+    \url{https://github.com/Skychutt/traditional-machine-learning-course}
+  note: 'GitHub repository. Accessed: 20 de noviembre de 2026'
+  title: '{传统机器学习全栈课程 (Traditional Machine Learning Full-Stack Course)}'
+  year: 2026
+...
