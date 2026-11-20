@@ -2632,3 +2632,42 @@ Samko_2006:
   volume: 27
   year: 2006
 ...
+---
+Rodosthenous2021:
+  ENTRYTYPE: unpublished
+  abstract: Non-linear dimensionality reduction can be performed by 
+    \textit{manifold learning} approaches, such as Stochastic Neighbour 
+    Embedding (SNE), Locally Linear Embedding (LLE) and Isometric Feature 
+    Mapping (ISOMAP). These methods aim to produce two or three latent 
+    embeddings, primarily to visualise the data in intelligible representations.
+    This manuscript proposes extensions of Student's t-distributed SNE (t-SNE), 
+    LLE and ISOMAP, for dimensionality reduction and visualisation of multi-view
+    data. Multi-view data refers to multiple types of data generated from the 
+    same samples. The proposed multi-view approaches provide more comprehensible
+    projections of the samples compared to the ones obtained by visualising each
+    data-view separately. Commonly visualisation is used for identifying 
+    underlying patterns within the samples. By incorporating the obtained 
+    low-dimensional embeddings from the multi-view manifold approaches into the 
+    K-means clustering algorithm, it is shown that clusters of the samples are 
+    accurately identified. Through the analysis of real and synthetic data the 
+    proposed multi-SNE approach is found to have the best performance. We 
+    further illustrate the applicability of the multi-SNE approach for the 
+    analysis of multi-omics single-cell data, where the aim is to visualise and 
+    identify cell heterogeneity and cell types in biological tissues relevant to
+    health and disease.
+  archivePrefix: arXiv
+  arxivid: 2101.06763v3
+  author:
+  - first: Theodoulos
+    last: Rodosthenous
+  - first: Vahid
+    last: Shahrezaei
+  - first: Marina
+    last: Evangelou
+  eprint: http://arxiv.org/abs/2101.06763v3
+  file:
+  - ~/.local/share/cobib/Rodosthenous2021.pdf
+  primaryClass: stat.ML
+  title: Multi-view Data Visualisation via Manifold Learning
+  year: 2021
+...
