@@ -2609,3 +2609,26 @@ skychutt_ml_course:
   title: '{传统机器学习全栈课程 (Traditional Machine Learning Full-Stack Course)}'
   year: 2026
 ...
+---
+Samko_2006:
+  ENTRYTYPE: article
+  author:
+  - first: O.
+    last: Samko
+  - first: A.D.
+    last: Marshall
+  - first: P.L.
+    last: Rosin
+  doi: 10.1016/j.patrec.2005.11.017
+  issn: 0167-8655
+  journal: Pattern Recognition Letters
+  month: jul
+  number: 9
+  pages: 968{\textendash}979
+  publisher: Elsevier BV
+  title: Selection of the optimal parameter value for the Isomap algorithm
+  url:
+  - http://dx.doi.org/10.1016/j.patrec.2005.11.017
+  volume: 27
+  year: 2006
+...
