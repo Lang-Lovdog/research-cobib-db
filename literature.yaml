@@ -2693,3 +2693,24 @@ Raheja_2018:
   volume: 115
   year: 2018
 ...
+---
+Paul_2017:
+  ENTRYTYPE: article
+  author:
+  - first: Rahul
+    last: Paul
+  - first: Stephan K.
+    last: Chalup
+  doi: 10.1016/j.patrec.2017.09.032
+  issn: 0167-8655
+  journal: Pattern Recognition Letters
+  month: dec
+  pages: 160{\textendash}166
+  publisher: Elsevier BV
+  title: A study on validating non-linear dimensionality reduction using 
+    persistent homology
+  url:
+  - http://dx.doi.org/10.1016/j.patrec.2017.09.032
+  volume: 100
+  year: 2017
+...
