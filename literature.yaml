@@ -2764,3 +2764,27 @@ Niu_2025:
   volume: 15
   year: 2025
 ...
+---
+Huang_2019:
+  ENTRYTYPE: article
+  author:
+  - first: Xuan
+    last: Huang
+  - first: Lei
+    last: Wu
+  - first: Yinsong
+    last: Ye
+  doi: 10.1142/s0218001419500174
+  issn: 1793-6381
+  journal: International Journal of Pattern Recognition and Artificial 
+    Intelligence
+  month: sep
+  number: 10
+  pages: 1950017
+  publisher: World Scientific Pub Co Pte Ltd
+  title: A Review on Dimensionality Reduction Techniques
+  url:
+  - http://dx.doi.org/10.1142/S0218001419500174
+  volume: 33
+  year: 2019
+...
