@@ -2737,3 +2737,30 @@ Velliangiri_2019:
   volume: 165
   year: 2019
 ...
+---
+Niu_2025:
+  ENTRYTYPE: article
+  author:
+  - first: Hongqi
+    last: Niu
+  - first: Gabrielle B.
+    last: McCallum
+  - first: Anne B.
+    last: Chang
+  - first: Khalid
+    last: Khan
+  - first: Sami
+    last: Azam
+  doi: 10.1038/s41598-025-07725-9
+  issn: 2045-2322
+  journal: Scientific Reports
+  month: jul
+  number: 1
+  publisher: Springer Science and Business Media LLC
+  title: 'Exploring unsupervised feature extraction algorithms: tackling high dimensionality
+    in small datasets'
+  url:
+  - http://dx.doi.org/10.1038/s41598-025-07725-9
+  volume: 15
+  year: 2025
+...
