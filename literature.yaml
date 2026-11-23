@@ -2788,3 +2788,26 @@ Huang_2019:
   volume: 33
   year: 2019
 ...
+---
+Anowar_2021:
+  ENTRYTYPE: article
+  author:
+  - first: Farzana
+    last: Anowar
+  - first: Samira
+    last: Sadaoui
+  - first: Bassant
+    last: Selim
+  doi: 10.1016/j.cosrev.2021.100378
+  issn: 1574-0137
+  journal: Computer Science Review
+  month: may
+  pages: 100378
+  publisher: Elsevier BV
+  title: Conceptual and empirical comparison of dimensionality reduction 
+    algorithms (PCA, KPCA, LDA, MDS, SVD, LLE, ISOMAP, LE, ICA, t-SNE)
+  url:
+  - http://dx.doi.org/10.1016/j.cosrev.2021.100378
+  volume: 40
+  year: 2021
+...
