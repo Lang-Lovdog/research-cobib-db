@@ -2714,3 +2714,26 @@ Paul_2017:
   volume: 100
   year: 2017
 ...
+---
+Velliangiri_2019:
+  ENTRYTYPE: article
+  author:
+  - first: S.
+    last: Velliangiri
+  - first: S.
+    last: Alagumuthukrishnan
+  - first: S Iwin
+    last: Thankumar
+    particle: joseph
+  doi: 10.1016/j.procs.2020.01.079
+  issn: 1877-0509
+  journal: Procedia Computer Science
+  pages: 104{\textendash}111
+  publisher: Elsevier BV
+  title: A Review of Dimensionality Reduction Techniques for Efficient 
+    Computation
+  url:
+  - http://dx.doi.org/10.1016/j.procs.2020.01.079
+  volume: 165
+  year: 2019
+...
